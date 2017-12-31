@@ -1,6 +1,6 @@
 Welcome to **TMDbISEL** - Android Client for the [TheMovieDatabase.Org](https://www.themoviedb.org/) service (referred to as TMDb in the following documentation).
  
-This wiki is the main source of documentation regarding the development of this application as part of the course in Mobile Application Development Lectured at  [ISEL](www.isel.pt) during the first semester of the 2015/2016 school year.
+This wiki is the main source of documentation regarding the development of this application as part of the course in Mobile Application Development Lectured at  [ISEL](www.isel.pt).
 
 Our intent is to build an Android application that will allow the user to access the data in the TMDb in a practical manner. We will make use of the [TMDb API](https://www.themoviedb.org/documentation/api) considering the best practices in software development learned thus far.
 
